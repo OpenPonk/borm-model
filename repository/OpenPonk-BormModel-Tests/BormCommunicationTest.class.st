@@ -124,6 +124,7 @@ BormCommunicationTest >> testCreationFromToNamed [
 BormCommunicationTest >> testEmptyCommunication [
 
 	self assertEmpty: emptyCommunication dataFlows.
+	self assertEmpty: emptyCommunication elements.
 	self assert: emptyCommunication constraint identicalTo: nil
 ]
 
